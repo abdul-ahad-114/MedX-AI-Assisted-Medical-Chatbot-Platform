@@ -128,8 +128,3 @@ open up localhost:
    - ECR_REPO
    - PINECONE_API_KEY
    - OPENAI_API_KEY
-
-    
-=======
-# MedX-AI-Assisted-Medical-Chatbot-Platform
->>>>>>> 456a1a005bcbabacb9f990a50e48d5728d261306
